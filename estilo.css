@@ -1,0 +1,253 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+/* encabezado */
+  .hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+  background-image: url("https://mir-s3-cdn-cf.behance.net/project_modules/1400/9afe0493484903.5e66500f8dea4.gif");
+  background-size: cover ;
+  background-repeat: no-repeat;
+  color: rgb(236, 237, 240);
+  padding: 60px 20px;
+  filter: brightness(0.4); 
+}
+ 
+  
+.hero-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+.hero-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid rgb(245, 243, 243);
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+.encabezado h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #fdfeff; 
+}
+
+.btn-primary {
+  display: inline-block;
+  background: #8a618a;
+  color: rgb(0, 0, 0);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background: #a1848e;
+}
+
+h2 {
+  color: rgb(134, 166, 253);   
+  font-family: Tahoma; 
+}
+
+.menu {
+  background: rgb(229, 194, 194);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+.menu li {
+  margin: 0 15px;
+}
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+.menu a:hover {
+  color: #eecdec;
+}
+
+/* Contenido principal */
+.contenido {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.section {
+  margin-bottom: 60px;
+}
+
+.one-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  text-align: center;  
+  gap: 20px;
+  padding: 30px;
+  font-size: 20px;
+}
+
+.one-column .column {
+  max-width: 800px; 
+  width: 100%;
+}
+
+/* Proyectos, redes, formulario */
+.conocimientos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
+.conocimiento {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.conocimiento:hover {
+  transform: translateY(-5px);
+}
+.conocimiento img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.proyectos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.proyecto-card {
+  display: flex;
+  gap: 15px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.proyecto-card img {
+  width: 120px;
+  border-radius: 8px;
+}
+
+.redes-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  justify-content: center; /* centra los íconos */
+}
+
+.redes-list li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.redes-list li a img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.3s;
+}
+
+.redes-list li a:hover img {
+  transform: scale(1.1); 
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.form-card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  background: rgba(255,255,255,0.1);
+}
+
+.form-card-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #87b5eb;
+}
+
+.contact-form {
+  background: #f7f7f7;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 500px; 
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #66aaff;
+  outline: none;
+}
+
+
+ .miBoton {
+        background-color: #87abd1; 
+        color: white; 
+        padding: 10px 20px;
+        border: none; 
+        border-radius: 5px; 
+        cursor: pointer; 
+        font-size: 20px; 
+    }
+
+    .miBoton:hover {
+                background-color: #b584c4;
+        }
